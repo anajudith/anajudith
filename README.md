@@ -50,7 +50,7 @@ Adoro conversar sobre tecnologia, oportunidades e conhecer pessoas novas 🥰
 
 <p align="center">
   <a href="https://github.com/anajudith">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=anajudith&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b0b0e&title_color=b9a6ff&icon_color=b9a6ff&text_color=f2f0ec&locale=pt-br" alt="Estatísticas do GitHub" />
+    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=anajudith&show_icons=true&hide_border=true&bg_color=0b0b0e&title_color=b9a6ff&icon_color=b9a6ff&text_color=f2f0ec&locale=pt-br" alt="Estatísticas do GitHub" />
     <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anajudith&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b0e&title_color=b9a6ff&text_color=f2f0ec&locale=pt-br" alt="Linguagens mais usadas" />
   </a>
 </p>
